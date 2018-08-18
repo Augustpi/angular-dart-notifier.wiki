@@ -14,7 +14,10 @@
 
 
 ```
-Notifier(type, title, content, duration).show();
+Notifier('info', 'title', 'content here', 1000).show();
 ```
+
+* **info** -> 'success', 'info', 'todo', 'reminder', 'warning' and 'danger' select one of them, 
+* **duration** int **milliseconds**
 
 ![Angular dart notifier example](https://woorklab.com/images/notifier2.png)

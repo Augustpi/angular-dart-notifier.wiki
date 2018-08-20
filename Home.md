@@ -1,8 +1,14 @@
+# Angular dart web notifier 
 ## Welcome to the angular-dart-notifier wiki!
 
 ![Angular dart Notifier](https://woorklab.com/images/notifier.png)
 
+## Demo link
+
 [Angular dart web notifier demo page](https://augustpi.github.io/angular-dart-notifier/)
+
+
+## How to use
 
 * First step import notifier.dart file in the **lib/src/** directory
 
